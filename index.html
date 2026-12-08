@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhatia Cloth House | The Ultimate Clothing Store — Sujanpur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Crimson Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>Main Bazaar, Near Tempo Stand, Sujanpur • Open Daily 10 AM – 8 PM</span>
+      <a href="tel:+919888543014">Call / WhatsApp: +91 98885 43014</a>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <div class="logo-circle logo-circle-sm">
+          <img src="logo.png" alt="Bhatia Cloth House Logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Bhatia Cloth House</span>
+          <span class="brand-sub">The Ultimate Clothing Store</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#collections">Products</a></li>
+        <li><a href="#showroom">Showroom</a></li>
+        <li><a href="#contact" class="nav-cta">Visit / Inquire</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <p class="eyebrow">Main Bazaar, Sujanpur • Pathankot District</p>
+        <h1>The Ultimate Clothing Store for Every Celebration</h1>
+        <p class="hero-desc">
+          Explore four expansive floors of designer bridal lehengas, everyday unstitched suits, festive sarees, and men's royal ethnic wear—all under one roof at honest prices.
+        </p>
+        <div class="hero-actions">
+          <a href="#collections" class="btn btn-gold">View Products</a>
+          <a href="#showroom" class="btn btn-light-outline">Tour Our Showroom</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>30,000 sq. ft.</strong>
+            <span>4-Floor Showroom</span>
+          </div>
+          <div class="stat">
+            <strong>21.5K+</strong>
+            <span>Instagram Community</span>
+          </div>
+          <div class="stat">
+            <strong>4.2 ★</strong>
+            <span>780+ Customer Reviews</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="logo-circle logo-circle-lg">
+          <img src="logo.png" alt="Bhatia Cloth House Sujanpur Logo" />
+        </div>
+        <p class="hero-card-title">Bhatia Cloth House</p>
+        <p class="hero-card-sub">Near Tempo Stand, Main Bazaar, Sujanpur</p>
+        <p class="hero-handle">Instagram: @bhatia_sujanpur</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- About Us Section -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <p class="section-label">About Us</p>
+          <h2>A Legacy of Trust, Variety & Value in Sujanpur</h2>
+          <p>
+            Located in the heart of Main Bazaar near Tempo Stand, <strong>Bhatia Cloth House</strong> is the largest multi-floor family clothing showroom in the Pathankot district. Spanning four spacious floors, we bring together everyday comfort and grand wedding fashion under one roof.
+          </p>
+          <p>
+            From casual cotton prints to hand-embroidered bridal lehengas, Banarasi sarees, and tailored men's Jodhpuri suits, every floor is curated to match the latest trends.
+          </p>
+        </div>
+
+        <div class="highlights-grid">
+          <div class="highlight-box">
+            <h3>4 Dedicated Floors</h3>
+            <p>Organized sections for Casual Wear, Bridal Couture, Sarees, and Men's Festive & Formal wear.</p>
+          </div>
+          <div class="highlight-box">
+            <h3>Trend-Driven Drops</h3>
+            <p>Fresh seasonal collections showcased regularly in-store and on <strong>@bhatia_sujanpur</strong>.</p>
+          </div>
+          <div class="highlight-box">
+            <h3>Honest Pricing</h3>
+            <p>Direct sourcing keeps daily-wear suits affordable alongside complete wedding trousseaus.</p>
+          </div>
+          <div class="highlight-box">
+            <h3>Personal Styling Staff</h3>
+            <p>Dedicated floor specialists help families coordinate outfits for weddings and festivals.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products / Collections Section (On-Page Gallery + Filters) -->
+    <section id="collections" class="section section-crimson-tint">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-label">Our Products</p>
+            <h2>Featured Collections (Click Any Photo to Enlarge)</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter collections">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="women">Women's Ethnic</button>
+            <button class="filter-btn" data-filter="bridal">Bridal & Party</button>
+            <button class="filter-btn" data-filter="men">Men's Festive</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Product 1 -->
+          <article class="product-card" data-category="women">
+            <div class="product-img-wrap">
+              <img
+                src="product1.jpg"
+                data-fallback="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80"
+                alt="Unstitched Cotton and Silk Print Suits"
+                class="zoomable"
+              />
+              <span class="product-badge">Casual Wear</span>
+            </div>
+            <div class="product-body">
+              <span class="product-tag">Women's Ethnic</span>
+              <h3>Unstitched Cotton & Print Suits</h3>
+              <p>Breathable daily-wear cotton and silk-blend suits with printed and thread-work dupattas in seasonal shades.</p>
+              <a href="#contact" class="card-link" data-inquiry="Women's Casual / Unstitched Suits">Inquire About This Collection →</a>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card" data-category="bridal">
+            <div class="product-img-wrap">
+              <img
+                src="product2.jpg"
+                data-fallback="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80"
+                alt="Designer Bridal Lehengas"
+                class="zoomable"
+              />
+              <span class="product-badge">Bridal Couture</span>
+            </div>
+            <div class="product-body">
+              <span class="product-tag">Bridal & Wedding</span>
+              <h3>Designer Bridal Lehengas</h3>
+              <p>Hand-embroidered bridal and sangeet lehengas in rich crimson velvet, raw silk, and organza.</p>
+              <a href="#contact" class="card-link" data-inquiry="Bridal Lehenga / Party Wear">Inquire About This Collection →</a>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card" data-category="women">
+            <div class="product-img-wrap">
+              <img
+                src="product3.jpg"
+                data-fallback="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=800&q=80"
+                alt="Designer Sarees and Co-ord Sets"
+                class="zoomable"
+              />
+              <span class="product-badge">Festive Edit</span>
+            </div>
+            <div class="product-body">
+              <span class="product-tag">Saree & Co-ord Floor</span>
+              <h3>Designer Sarees & Co-ord Sets</h3>
+              <p>Banarasi silk, lightweight georgette sarees, and contemporary ready-to-wear co-ord sets for celebrations.</p>
+              <a href="#contact" class="card-link" data-inquiry="Designer Sarees / Co-ord Sets">Inquire About This Collection →</a>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="product-card" data-category="bridal">
+            <div class="product-img-wrap">
+              <img
+                src="product4.jpg"
+                data-fallback="https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=800&q=80"
+                alt="Embroidered Partywear Suits"
+                class="zoomable"
+              />
+              <span class="product-badge">Party Wear</span>
+            </div>
+            <div class="product-body">
+              <span class="product-tag">Bridal & Party</span>
+              <h3>Embroidered Partywear Suits</h3>
+              <p>Statement zari, mirror-work, and scalloped dupatta ensembles tailored for receptions and festive nights.</p>
+              <a href="#contact" class="card-link" data-inquiry="Bridal Lehenga / Party Wear">Inquire About This Collection →</a>
+            </div>
+          </article>
+
+          <!-- Product 5 -->
+          <article class="product-card" data-category="men">
+            <div class="product-img-wrap">
+              <img
+                src="product5.jpg"
+                data-fallback="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80"
+                alt="Men's Jodhpuri Suits and Coat-Pants"
+                class="zoomable"
+              />
+              <span class="product-badge">Men's Formal</span>
+            </div>
+            <div class="product-body">
+              <span class="product-tag">Men's Formal Floor</span>
+              <h3>Jodhpuri Suits & Coat-Pants</h3>
+              <p>Sharp, structured Jodhpuri bandhgalas and formal coat-pant sets crafted for groomsmen and receptions.</p>
+              <a href="#contact" class="card-link" data-inquiry="Men's Jodhpuri / Kurta Pajama">Inquire About This Collection →</a>
+            </div>
+          </article>
+
+          <!-- Product 6 -->
+          <article class="product-card" data-category="men">
+            <div class="product-img-wrap">
+              <img
+                src="product6.jpg"
+                data-fallback="https://images.unsplash.com/photo-1622122201714-77da0ca8e5d2?auto=format&fit=crop&w=800&q=80"
+                alt="Men's Kurta Pajamas and Indo-Western"
+                class="zoomable"
+              />
+              <span class="product-badge">Men's Ethnic</span>
+            </div>
+            <div class="product-body">
+              <span class="product-tag">Men's Ethnic Floor</span>
+              <h3>Kurta Pajamas & Indo-Western</h3>
+              <p>Festive silk-blend kurta pajamas paired with textured Nehru waistcoats and modern Indo-Western styles.</p>
+              <a href="#contact" class="card-link" data-inquiry="Men's Jodhpuri / Kurta Pajama">Inquire About This Collection →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showroom Gallery Section (Directly On Website) -->
+    <section id="showroom" class="section">
+      <div class="container">
+        <p class="section-label">Inside Our Showroom</p>
+        <h2>4 Floors of Fashion in Main Bazaar, Sujanpur</h2>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img
+              src="showroom1.jpg"
+              data-fallback="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80"
+              alt="Bhatia Cloth House Main Showroom Floor"
+              class="zoomable"
+            />
+            <figcaption>Spacious Multi-Floor Showroom • 30,000 sq. ft.</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="showroom2.jpg"
+              data-fallback="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=900&q=80"
+              alt="Bhatia Cloth House Bridal and Ethnic Wear Floor"
+              class="zoomable"
+            />
+            <figcaption>Dedicated Bridal, Saree & Men's Festive Floors</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="showroom3.jpg"
+              data-fallback="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=900&q=80"
+              alt="Bhatia Cloth House Suit and Fabric Displays"
+              class="zoomable"
+            />
+            <figcaption>Hundreds of Unstitched & Ready-to-Wear Designs</figcaption>
+          </figure>
+        </div>
+
+        <!-- Customer Reviews -->
+        <div class="testimonial-grid">
+          <blockquote class="testimonial-card">
+            <p>"Best shop in Sujanpur for ladies' suits and bridal wear—huge variety across all floors at very reasonable prices."</p>
+            <footer>— Verified Local Shopper</footer>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <p>"We did our entire family wedding shopping here, from bridal lehengas to men's kurtas and coat-pants. Everything is under one roof."</p>
+            <footer>— Pathankot Family Customer</footer>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <p>"Their Instagram reels always match what is actually in stock at the showroom. Great quality fabrics and helpful staff."</p>
+            <footer>— @bhatia_sujanpur Follower</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Inquiry Section -->
+    <section id="contact" class="section section-crimson-dark">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="section-label label-gold">Visit or Contact Us</p>
+          <h2>Plan Your Visit to Bhatia Cloth House</h2>
+          <p>Have a question about a design, bulk wedding shopping, or showroom stock? Fill out the inquiry form or reach out directly.</p>
+
+          <ul class="info-list">
+            <li>
+              <strong>Address:</strong>
+              <span>Near Tempo Stand, Main Bazaar, Pathankot – Sujanpur Link Rd, Sujanpur, Punjab 145023</span>
+            </li>
+            <li>
+              <strong>Store Timings:</strong>
+              <span>Open Everyday • 10:00 AM – 8:00 PM</span>
+            </li>
+            <li>
+              <strong>Phone / WhatsApp:</strong>
+              <span><a href="tel:+919888543014">+91 98885 43014</a></span>
+            </li>
+            <li>
+              <strong>Instagram:</strong>
+              <span>@bhatia_sujanpur</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Interactive On-Page Inquiry Form -->
+        <form id="inquiryForm" class="inquiry-form">
+          <h3>Quick Store Inquiry</h3>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Priya Sharma" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone / WhatsApp Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g. 98765 43210" required />
+          </div>
+          <div class="form-group">
+            <label for="category">Looking For</label>
+            <select id="category" name="category">
+              <option value="Women's Casual / Unstitched Suits">Women's Casual / Unstitched Suits</option>
+              <option value="Bridal Lehenga / Party Wear">Bridal Lehenga / Party Wear</option>
+              <option value="Designer Sarees / Co-ord Sets">Designer Sarees / Co-ord Sets</option>
+              <option value="Men's Jodhpuri / Kurta Pajama">Men's Jodhpuri / Kurta Pajama</option>
+              <option value="Complete Family Wedding Shopping">Complete Family Wedding Shopping</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message (Optional)</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell us your preferred styles, dates, or budget..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Submit Inquiry</button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- On-Page Image Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lightboxClose" class="lightbox-close" aria-label="Close image preview">×</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo-circle logo-circle-sm">
+          <img src="logo.png" alt="Bhatia Cloth House Logo" />
+        </div>
+        <div>
+          <strong>Bhatia Cloth House</strong>
+          <p>Main Bazaar, Sujanpur • Open Daily 10 AM – 8 PM</p>
+        </div>
+      </div>
+      <p class="footer-copy">© 2026 Bhatia Cloth House, Sujanpur. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
